@@ -245,7 +245,7 @@ const BOOKS = [
     author: "James Clear",
     category: "personal-growth",
     rating: 4,
-    coverImage: "/assets/Atomic Habits.png",
+    coverImage: "/assets/Atomic habits.png",
     mindsetShift:
       "You don't fail at new habits because you're lazy or indisciplined. You fail when the 4 laws of behaviour change mentioned in the book are not applied to the new habit you're trying to form. This shift had me asking myself; 'How can I apply these 4 laws to make my new habit that stick' instead of; 'Am I lazy or indisciplined?'",
     whoShouldRead:
