@@ -538,6 +538,9 @@ blockquote.big-quote{
 }
 
 @media (max-width: 720px){
+   .logo {
+    font-size: 12px;
+  }
   .header-inner{ padding: 18px 24px; }
   .site-nav{
     position: fixed;
