@@ -350,6 +350,34 @@ const BOOKS = [
     amazonUrl: "https://amzn.to/4yxefAT",
     favorite: false
   },
+  {
+    id: "eat-that-frog",
+    title: "Eat That Frog",
+    author: "Brian Tracy",
+    category: "personal-growth",
+    rating: 4,
+    coverImage: "/assets/eat-that-frog.png",
+    mindsetShift:
+      "The tasks that you're likely to procrastinate are the ones that you find most tedious yet are also the ones that can move the needle in your favor the most. Tackle it first and the fulfillment that comes with it will fuel you to tacle your other smaller tasks! Short read and very insghtful.",
+    whoShouldRead:
+      "For the anyone who has the awful habit of procrastinating.",
+    amazonUrl: "https://amzn.to/4c33tZI",
+    favorite: false
+  },
+  {
+    id: "who-moved-my-cheese",
+    title: "Who Moved My Cheese?",
+    author: "Spencer Johnson",
+    category: "personal-growth",
+    rating: 5,
+    coverImage: "/assets/who moved my cheese.png",
+    mindsetShift:
+      "Change is inevitable and being able to adapt to change is very important. This lesson was thought through a very interesting story! Short read but very powerful.",
+    whoShouldRead:
+      "For the anyone who struggles to adapt to change",
+    amazonUrl: "https://amzn.to/4gBHOJA",
+    favorite: false
+  }
 ];
 
 const CATEGORY_META = {
