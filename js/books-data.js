@@ -377,6 +377,20 @@ const BOOKS = [
       "For the anyone who struggles to adapt to change",
     amazonUrl: "https://amzn.to/4gBHOJA",
     favorite: false
+  },
+   {
+    id: "start-with-yourself",
+    title: "Start With Yourself",
+    author: "Emma Grede",
+    category: "personal-growth",
+    rating: 5,
+    coverImage: "/assets/start-with-yourself.png",
+    mindsetShift:
+      "Title says it all! Before anything in your life begins to work, you need to start within. Do the inner work and everything else will start to fall into place much easily. Read this book because Emma Grede is one of my favorite women enterpreneurs and I learned so much.",
+    whoShouldRead:
+      "For the ambitious woman",
+    amazonUrl: "https://amzn.to/4iKnAja",
+    favorite: false
   }
 ];
 
