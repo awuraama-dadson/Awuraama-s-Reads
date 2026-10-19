@@ -72,6 +72,20 @@ const BOOKS = [
     favorite: false
   },
   {
+    id: "change-your-paradigm",
+    title: "Change Your Paradigm, Change Your Life",
+    author: "Bob Proctor",
+    category: "mindset-manifestation",
+    rating: 4,
+    coverImage: "/assets/change-your-paradigm.png",
+    mindsetShift:
+      "Your results won't change significantly until your underlying beliefs and thought patterns change. This book helped me understand that sometimes, the problem isn't a lack of desire or effort but the paradigm I'm operating from. It had me asking myself, “What beliefs are running my life on autopilot, and are they aligned with the reality I want to create?” instead of wondering why I kept wanting different results while thinking and behaving in the same ways.",
+    whoShouldRead:
+      "For anyone who's tired of repeating the same patterns, struggling to move beyond their current circumstances, or wondering why their goals seem so far out of reach.",
+    amazonUrl: "https://amzn.to/4yXtRxv",
+    favorite: false
+  },
+  {
     id: "the-richest-man",
     title: "The Richest Man in Babylon",
     author: "George Samuel Clason",
@@ -390,6 +404,20 @@ const BOOKS = [
     whoShouldRead:
       "For the ambitious woman",
     amazonUrl: "https://amzn.to/4iKnAja",
+    favorite: false
+  },
+  {
+    id: "an-enemy-called-average",
+    title: "An Enemy Called Average",
+    author: "John Mason",
+    category: "personal-growth",
+    rating: 3,
+    coverImage: "/assets/an-enemy-called.png",
+    mindsetShift:
+      "You don't have to settle for an ordinary life just because an ordinary life is what everyone around you is living. This book challenged me to question the habits, mindsets, and excuses that keep people stuck in mediocrity. It had me asking myself, “Am I making choices that align with the life I say I want, or am I simply doing what feels comfortable?” instead of settling for less than I'm capable of.",
+    whoShouldRead:
+      "For anyone who knows they're capable of more but keeps playing it safe, making excuses, or settling for less than they truly want.",
+    amazonUrl: "https://amzn.to/47sjHsE",
     favorite: false
   }
 ];
