@@ -100,6 +100,19 @@ const BOOKS = [
     favorite: true
   },
   {
+    id: "the-millionaire-fastlane",
+    title: "The Millionaire Fastlane",
+    author: "MJ DeMarco",
+    category: "money",
+    rating: 5,
+    coverImage: "/assets/the millionaire fastlane.png",
+    mindsetShift: "There're three lanes when it comes to money making. The Sidewalk, the Slowlane and the Fastlane. The fastlane is guaranteed to make you wealthy and fast, if you do it right! This book helped me develop more of a producer's mindset and it gave me so much insight in building wealth and fast.",
+    whoShouldRead:
+      "For anyone who doesn't want to wait till they're gray and old to become wealthy",
+    amazonUrl: "https://link.amazon/B0ip4TZik",
+    favorite: false
+  },
+  {
     id: "badass-at-making-money",
     title: "You Are a Badass at Making Money",
     author: "Jen Sincero",
